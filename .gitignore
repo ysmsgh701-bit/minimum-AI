@@ -1,0 +1,86 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir.xml
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The Python Python extension for Visual Studio Code generates this
+__pycache__/
+
+# Visual Studio Code related
+.vscode/
+.history/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Android related
+**/android/app/src/main/res/drawable-hdpi/
+**/android/app/src/main/res/drawable-mdpi/
+**/android/app/src/main/res/drawable-xhdpi/
+**/android/app/src/main/res/drawable-xxhdpi/
+**/android/app/src/main/res/drawable-xxxhdpi/
+**/android/app/src/main/res/values-v21/
+**/android/app/src/main/res/values-v24/
+**/android/app/src/main/res/values-v26/
+**/android/app/src/main/res/values-v28/
+**/android/app/src/main/res/values-v31/
+**/android/app/src/main/res/values-v33/
+**/android/app/src/main/res/values-v34/
+**/android/app/src/main/res/values-night-v21/
+**/android/app/src/main/res/values-night-v24/
+**/android/app/src/main/res/values-night-v26/
+**/android/app/src/main/res/values-night-v28/
+**/android/app/src/main/res/values-night-v31/
+**/android/app/src/main/res/values-night-v33/
+**/android/app/src/main/res/values-night-v34/
+android/key.properties
+android/local.properties
+android/app/google-services.json
+android/app/src/main/assets/
+android/app/src/main/jniLibs/
+android/app/src/main/res/raw/
+
+# iOS related
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets.zip
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.h
+ios/Runner/GeneratedPluginRegistrant.m
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Internal/
+ios/Runner/GoogleService-Info.plist
+
+# Web related
+lib/generated_plugin_registrant.dart
+
+# Symbolication related
+app.*.symbols
+obj/
